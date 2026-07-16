@@ -1,0 +1,36 @@
+MIT License
+
+Copyright (c) 2026 Quant Learning Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+本课程体系内容（含 lesson 正文、示例、notebook、reference 文件）同样以 MIT 协议授权。
+但请注意以下关于内容的特别声明：
+
+1. **教学性质。** 本课程为教育目的编写，所有策略、参数、仓位计算、回测结果均为教学示例，不构成投资建议。实盘交易风险自担。
+
+2. **未核验的外部事实。** 课程中大量标记 `pending / 待联网核验` 的内容（包括但不限于 A 股交易规则、券商 API 行为、数据源字段口径、税率法规等）为教学假设，未经官方来源核实。这些内容不构成事实陈述，不应作为实盘操作依据。
+
+3. **合规与税务。** RG02 及其他课程中涉及合规、税务、法律的内容仅为框架性认知，不构成法律或税务建议。具体个案应以持牌专业人士意见为准。
+
+4. **第三方数据源。** 课程引用的 akshare、Tushare、东方财富等第三方数据源和 API，其可用性、字段口径、使用条款以各自官方文档为准，本课程不作保证。
+
+5. **券商接口。** EX01/EX02/EX03 中所有券商 API 行为描述为教学构造，实际接口行为以券商官方文档和实盘测试为准。
